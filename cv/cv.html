@@ -40,7 +40,7 @@ h1 i { display: inline-block; width: .14em; height: .14em; margin-left: .04em; b
 .rule { height: .6pt; background: var(--rule); }
 
 /* sections: label column + content, like the site */
-.sec { display: grid; grid-template-columns: 30mm 1fr; gap: 5mm; padding: 3.8mm 0; border-top: .6pt solid var(--rule); }
+.sec { display: grid; grid-template-columns: 30mm 1fr; gap: 5mm; padding: 3.2mm 0; border-top: .6pt solid var(--rule); }
 .sec:first-of-type { border-top: 0; }
 .lab { font-size: 7.4pt; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-top: .6mm; }
 .lab em { display: block; font-style: normal; font-size: 7.4pt; color: var(--quiet); margin-bottom: 1mm; letter-spacing: .04em; }
@@ -48,9 +48,11 @@ h1 i { display: inline-block; width: .14em; height: .14em; margin-left: .04em; b
 .lead { font: 400 10.2pt/1.48 'Jakarta'; letter-spacing: -.012em; color: var(--ink); }
 .lead strong { font-weight: 600; }
 
-.job + .job { margin-top: 3.2mm; padding-top: 3.2mm; border-top: .5pt solid var(--rule-soft); }
+.job + .job { margin-top: 2.8mm; padding-top: 2.8mm; border-top: .5pt solid var(--rule-soft); }
 .job-h { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
 .job-h h3 { font: 600 10.6pt/1.3 'Jakarta'; letter-spacing: -.015em; }
+.edu { color: var(--body); }
+.edu strong { color: var(--ink); font-weight: 600; }
 .job-h time { font-size: 8.2pt; color: var(--muted); white-space: nowrap; }
 .as { margin-top: .3mm; font-weight: 500; color: var(--accent-ink); font-size: 8.8pt; }
 .job ul { margin-top: 1.5mm; display: grid; gap: .9mm; }
@@ -139,11 +141,8 @@ h1 i { display: inline-block; width: .14em; height: .14em; margin-left: .04em; b
   </section>
 
   <section class="sec">
-    <p class="lab">Selected work</p>
-    <ul class="rows">
-      <li><a href="https://ifeoluwaolatunde.com/case-studies/settlement-control-room"><strong>The Settlement Control Room</strong> (Payaza BackOffice): 95% faster settlement resolution. <span>ifeoluwaolatunde.com/case-studies/settlement-control-room</span></a></li>
-      <li><a href="https://ifeoluwaolatunde.com/case-studies/compliance"><strong>Rethinking Payaza’s compliance</strong> (Payaza BackOffice): risk-tiered merchant onboarding. <span>ifeoluwaolatunde.com/case-studies/compliance</span></a></li>
-    </ul>
+    <p class="lab">Education</p>
+    <div class="job-h"><p class="edu"><strong>BSc Computer Science</strong>, University of Lagos</p><time>2013 – 2018</time></div>
   </section>
 
   <section class="sec">
@@ -153,6 +152,14 @@ h1 i { display: inline-block; width: .14em; height: .14em; margin-left: .04em; b
       <li><strong>Design leadership:</strong> leading a design team, design operations, cross-functional alignment</li>
       <li><strong>Domain:</strong> payments infrastructure, merchant onboarding and KYC, FX, treasury and settlement</li>
       <li><strong>Tools:</strong> Figma, Paper, Claude, Jira and Confluence (Atlassian), Maze, Miro, Mural</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <p class="lab">Selected work</p>
+    <ul class="rows">
+      <li><a href="https://ifeoluwaolatunde.com/case-studies/settlement-control-room"><strong>The Settlement Control Room</strong> (Payaza BackOffice): 95% faster settlement resolution. <span>ifeoluwaolatunde.com/case-studies/settlement-control-room</span></a></li>
+      <li><a href="https://ifeoluwaolatunde.com/case-studies/compliance"><strong>Rethinking Payaza’s compliance</strong> (Payaza BackOffice): risk-tiered merchant onboarding. <span>ifeoluwaolatunde.com/case-studies/compliance</span></a></li>
     </ul>
   </section>
 
