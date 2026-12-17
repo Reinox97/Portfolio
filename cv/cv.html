@@ -17,7 +17,7 @@
 @page { size: A4; margin: 0; }
 :root {
   --ink: #16181C; --title: #22231F; --body: #3F413C; --muted: #6B6D66; --quiet: #8A8C85;
-  --rule: #DEDDD8; --rule-soft: #E9E9E7; --accent: #8BAA3C; --accent-ink: #5E7A1E; --band: #F8F7F5;
+  --rule: #DEDDD8; --rule-soft: #E9E9E7; --rule-faint: #EDECE9; --accent: #8BAA3C; --accent-ink: #5E7A1E; --band: #F8F7F5;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { background: #fff; }
@@ -37,10 +37,10 @@ h1 i { display: inline-block; width: .14em; height: .14em; margin-left: .04em; b
 .contact a { display: inline-flex; align-items: center; justify-content: flex-end; gap: 2.2mm; color: var(--ink); }
 .contact a b { font-weight: 400; color: var(--muted); font-size: 7.6pt; letter-spacing: .06em; text-transform: uppercase; }
 .contact a span { border-bottom: .5pt solid var(--rule); }
-.rule { height: .6pt; background: var(--rule); }
+.rule { height: .5pt; background: var(--rule-faint); }
 
 /* sections: label column + content, like the site */
-.sec { display: grid; grid-template-columns: 30mm 1fr; gap: 5mm; padding: 3.2mm 0; border-top: .6pt solid var(--rule); }
+.sec { display: grid; grid-template-columns: 30mm 1fr; gap: 5mm; padding: 3.2mm 0; border-top: .5pt solid var(--rule-faint); }
 .sec:first-of-type { border-top: 0; }
 .lab { font-size: 7.4pt; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-top: .6mm; }
 .lab em { display: block; font-style: normal; font-size: 7.4pt; color: var(--quiet); margin-bottom: 1mm; letter-spacing: .04em; }
